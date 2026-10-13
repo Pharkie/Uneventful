@@ -1,5 +1,11 @@
 # Uneventful
 
+> **Archived (October 2026).** This project is retired and no longer maintained. The live site at uneventful.cc has been taken down.
+>
+> AI assistants with Google Calendar access can now do this job from a plain request ("delete all the standups on these three calendars between 12 and 19 December"), showing you the matches and asking you to confirm before deleting. A separate app for it is no longer needed.
+>
+> The code stays here for reference.
+
 A simple, elegant web-based tool for deleting multiple Google Calendar events through an intuitive visual interface.
 
 ## The Problem
@@ -43,27 +49,11 @@ Uneventful/
 └── LICENSE
 ```
 
-## How to Use
-
-Simply visit **[www.uneventful.cc](https://www.uneventful.cc)** and sign in with your Google account. Select the events you want to delete and click "Delete Selected". That's it!
-
-## For Developers
-
-This is a free, open-source tool. The code is available here for transparency and educational purposes. The live instance is hosted and maintained for public use.
-
 ## License
 
 This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License - see the [LICENSE](LICENSE) file for details.
 
 **TL;DR:** You're free to use, share, and modify this software for non-commercial purposes, as long as you give credit and share modifications under the same license.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request. Note that this project is licensed for non-commercial use only.
-
-## Support
-
-If you encounter any issues or have questions, please [open an issue](https://github.com/Pharkie/Uneventful/issues) on GitHub.
 
 ---
 
